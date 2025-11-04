@@ -1,0 +1,5 @@
+{
+  "name": "Game Platform",
+  "description": "A modern gaming platform built with React and Tailwind CSS, featuring 10 exciting mini-games, including an engaging Toy Tycoon game.",
+  "requestFramePermissions": []
+}
